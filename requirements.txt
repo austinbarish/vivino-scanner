@@ -1,9 +1,9 @@
 pandas
 numpy
-streamlit
+streamlit>=1.68
 google.generativeai
 PyPDF2
-altair
+altair>=5.4
 seaborn
 matplotlib
 tqdm
@@ -11,3 +11,7 @@ typing
 requests
 dotenv
 beautifulsoup4
+Pillow>=10
+curl-cffi>=0.17.1
+pyarrow>=14
+cryptography>=43
