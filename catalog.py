@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import hashlib
 import os
 import random
 import re
@@ -16,6 +17,7 @@ from urllib.parse import urlencode
 from curl_cffi import requests
 
 DEFAULT = Path(".vivino-cache/ratings.db")
+BUNDLE = Path(__file__).with_name("db.parquet.enc")
 
 
 def connect(path=DEFAULT):
@@ -381,15 +383,62 @@ def restore(db, path):
         )
 
 
-def bootstrap(url="", token="", path=SNAPSHOT, database=DEFAULT):
+class BundleError(ValueError):
+    """The packaged catalog cannot be opened with this configuration."""
+
+
+def encrypt_snapshot(snapshot, target, key):
+    """Encrypt an explicitly selected Parquet export, never the SQLite cache."""
+    import pyarrow.parquet as pq
+    from cryptography.fernet import Fernet
+
+    if not key or not pq.ParquetFile(snapshot).metadata.num_rows:
+        raise ValueError("Set WINE_CATALOG_KEY and supply a nonempty catalog.")
+    ciphertext = Fernet(key).encrypt(Path(snapshot).read_bytes())
+    with tempfile.TemporaryDirectory(dir=target.parent) as folder:
+        output = Path(folder) / "db.enc"
+        output.write_bytes(ciphertext)
+        output.replace(target)
+
+
+def load_bundle(db, bundle, key):
+    """Authenticate before parsing. Merge each release once, even after local lookups."""
+    import pyarrow as pa
+    from cryptography.fernet import Fernet, InvalidToken
+
+    ciphertext = bundle.read_bytes()
+    version = hashlib.sha256(ciphertext).hexdigest()
+    db.execute("CREATE TABLE IF NOT EXISTS installed_bundles(version TEXT PRIMARY KEY)")
+    if db.execute(
+        "SELECT 1 FROM installed_bundles WHERE version=?", (version,)
+    ).fetchone():
+        return
+    try:
+        plaintext = Fernet(key).decrypt(ciphertext)
+    except (InvalidToken, ValueError, TypeError) as exc:
+        raise BundleError("Check WINE_CATALOG_KEY in Streamlit secrets.") from exc
+    restore(db, pa.BufferReader(plaintext))
+    with db:
+        db.execute("INSERT OR IGNORE INTO installed_bundles VALUES (?)", (version,))
+
+
+def bootstrap(
+    url="", token="", path=SNAPSHOT, database=DEFAULT, *, key="", bundle=BUNDLE
+):
     """Download only from operator configuration, never a menu-provided URL."""
     import requests as http
 
     with closing(connect(database)) as db:
         if path.exists() and not db.execute("SELECT 1 FROM catalog LIMIT 1").fetchone():
             restore(db, path)
+        if key and bundle.exists():
+            load_bundle(db, bundle, key)
         if not url:
-            return
+            return not (
+                bundle.exists()
+                and not key
+                and not db.execute("SELECT 1 FROM catalog LIMIT 1").fetchone()
+            )
         if not url.startswith("https://"):
             raise ValueError("Catalog storage requires HTTPS.")
         headers = {"Authorization": "Bearer " + token} if token else {}
@@ -411,6 +460,7 @@ def bootstrap(url="", token="", path=SNAPSHOT, database=DEFAULT):
                         out.write(block)
             restore(db, incoming)
             export_snapshot(db, path)
+            return True
 
 
 def upload_snapshot(url, token="", path=SNAPSHOT):
@@ -454,6 +504,11 @@ if __name__ == "__main__":
     parser.add_argument("--import-csv", type=Path, action="append")
     parser.add_argument("--pages", type=int, default=5)
     parser.add_argument("--export-parquet", type=Path)
+    parser.add_argument(
+        "--encrypt-snapshot",
+        type=Path,
+        help="Encrypt a reviewed catalog Parquet file into db.parquet.enc with WINE_CATALOG_KEY",
+    )
     parser.add_argument("--import-parquet", type=Path)
     parser.add_argument(
         "--upload-snapshot",
@@ -463,7 +518,11 @@ if __name__ == "__main__":
     parser.add_argument("--database", type=Path, default=DEFAULT)
     args = parser.parse_args()
     with closing(connect(args.database)) as db:
-        if args.upload_snapshot:
+        if args.encrypt_snapshot:
+            encrypt_snapshot(
+                args.encrypt_snapshot, BUNDLE, os.environ.get("WINE_CATALOG_KEY", "")
+            )
+        elif args.upload_snapshot:
             target = args.database.with_name("wines.parquet")
             if not db.execute("SELECT 1 FROM catalog LIMIT 1").fetchone():
                 parser.error("The catalog is empty.")

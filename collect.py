@@ -3,6 +3,7 @@
 import argparse
 import fcntl
 import itertools
+import os
 import time
 from contextlib import closing
 from pathlib import Path
@@ -151,6 +152,6 @@ if __name__ == "__main__":
     DEFAULT.parent.mkdir(exist_ok=True)
     with Path(DEFAULT.with_suffix(".lock")).open("a") as lock, closing(connect()) as db:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        bootstrap()
+        bootstrap(key=os.environ.get("WINE_CATALOG_KEY", ""))
         collect(db, args.target, args.max_pages)
         export_snapshot(db)

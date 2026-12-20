@@ -14,3 +14,4 @@ beautifulsoup4
 Pillow>=10
 curl-cffi>=0.17.1
 pyarrow>=14
+cryptography>=43

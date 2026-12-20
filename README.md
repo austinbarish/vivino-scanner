@@ -77,7 +77,17 @@ python catalog.py --import-parquet .vivino-cache/wines.parquet
 
 The collector uses Vivino Explore pages of up to 50 offers. It shuffles countries and samples unused pages from the first 20 for each country. Deeper pages repeated results during testing. The sample favors higher-rated bottles available in the US market. It is neither uniform nor exhaustive. Each batch is finite and runs only when invoked. Check applicable terms before collecting or reusing data.
 
-The private development snapshot includes rating data from [Vivino red wine](https://github.com/eallyy/vivino_red_wine), [Vivino Project](https://github.com/peppearme/Vivino-Project) and [Vivino scraper](https://github.com/chongzixin/vivino-scraper), as well as direct Vivino lookups. Third-party prices without reliable units and currencies are excluded. The archives and database are excluded from Git. Check licensing before redistribution. On a fresh checkout, restore a trusted snapshot or populate the database with the commands above.
+### Encrypted catalog on Streamlit
+
+The initial `db.parquet.enc` includes 116,714 ratings for approximately 51,000 labels. The app works without the key using local records, sample matches and optional live lookups. To unlock the catalog in Streamlit Community Cloud, deploy `app.py` using Python 3.11 and paste the private `WINE_CATALOG_KEY` TOML setting into **App settings → Secrets**. Save and reboot. Locally use `.streamlit/secrets.toml` or the environment variable of the same name. Keep a secure backup of the key outside Git. Generating another key will not unlock this file.
+
+On first Review, the server authenticates and decrypts the bundle with Fernet, then merges the ratings into local SQLite. Later runs skip an already installed bundle. The file contains no menus, search history, session data or credentials. Anyone using the deployed app can still see matched ratings. Restrict access to the app as appropriate. Only run trusted code with the key.
+
+For an intentional update, export a separate ratings snapshot, review its contents and permissions, and run `python catalog.py --encrypt-snapshot .vivino-cache/wines.parquet` with the original key in the environment. This replaces the encrypted file locally. Live lookups never push data to Git.
+
+### Catalog sources
+
+Historical Vivino ratings include direct lookups and archives from [Vivino red wine](https://github.com/eallyy/vivino_red_wine), [Vivino Project](https://github.com/peppearme/Vivino-Project), [Vivino scraper](https://github.com/chongzixin/vivino-scraper), [Joshua Kalob Bowles](https://www.kaggle.com/datasets/joshuakalobbowles/vivino-wine-data) and [Zhenyu Lin](https://www.kaggle.com/datasets/zhenyulin/whitewinepricerating) ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Additional sources include [Nikita Tkachenko, Vivino Red Wine](https://www.kaggle.com/datasets/nikitatkachenko/vivinoredwine) ([CDLA Permissive 1.0](https://cdla.dev/permissive-1-0/)) and [Joshua Kalob Bowles, Vivino Wine Data Top 10 Countries](https://www.kaggle.com/datasets/joshuakalobbowles/vivino-wine-data-top-10-countries-exchina) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The data was modified by normalizing labels and vintages, deduplicating records, standardizing links and excluding third-party prices with uncertain units. Source terms apply independently of the code license. Check permissions before sharing data or using it commercially.
 
 ### Private snapshot on Streamlit
 

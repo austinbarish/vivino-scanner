@@ -11,7 +11,7 @@ import requests
 import streamlit as st
 from PIL import Image
 
-from catalog import bootstrap, checkpoint, counts
+from catalog import BundleError, bootstrap, checkpoint, counts
 from discovery import enrich_list, food_matches
 from menusource import RateLimited, download, extract, parse, smart_parse, wine_table
 from regional import AREAS, LAND, locate, region_map
@@ -405,8 +405,11 @@ def prepare_catalog():
         except FileNotFoundError:
             return ""
 
-    bootstrap(setting("WINE_CATALOG_URL"), setting("WINE_CATALOG_TOKEN"))
-    return True
+    return bootstrap(
+        setting("WINE_CATALOG_URL"),
+        setting("WINE_CATALOG_TOKEN"),
+        key=setting("WINE_CATALOG_KEY"),
+    )
 
 
 def choose_card(entry):
@@ -598,7 +601,14 @@ def show_map(df, selected, geography):
 
 def review():
     try:
-        prepare_catalog()
+        if not prepare_catalog():
+            st.caption(
+                "The bundled catalog is locked. Add WINE_CATALOG_KEY to Streamlit secrets to enable it."
+            )
+    except BundleError:
+        st.warning(
+            "Could not unlock the bundled catalog. Check WINE_CATALOG_KEY in Streamlit secrets."
+        )
     except (ValueError, OSError, sqlite3.Error, KeyError, requests.RequestException):
         st.warning("Catalog restore unavailable. Using the local data on this server.")
     heading, action = st.columns([4, 1], vertical_alignment="center")

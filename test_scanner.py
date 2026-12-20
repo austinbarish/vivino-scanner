@@ -811,6 +811,54 @@ class DiscoveryTests(unittest.TestCase):
         features = zoom["data"]["values"]["objects"]["areas"]["geometries"]
         self.assertEqual([g["properties"]["district"] for g in features], ["Gironde"])
 
+    def test_bundle_is_optional_authenticated_and_installed_once(self):
+        from contextlib import closing
+
+        from cryptography.fernet import Fernet
+
+        import catalog
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            source = root / "source.parquet"
+            key = Fernet.generate_key()
+            bundle = root / "db.parquet.enc"
+            db_path = root / "app.db"
+            with closing(catalog.connect(root / "seed.db")) as db, db:
+                catalog.save(
+                    db,
+                    [
+                        {
+                            "label": "Unique Barolo 2018",
+                            "rating": 4.2,
+                            "year": "2018",
+                            "link": "",
+                        }
+                    ],
+                    "archive",
+                )
+                catalog.export_snapshot(db, source)
+            catalog.encrypt_snapshot(source, bundle, key)
+            self.assertNotIn(b"Unique Barolo", bundle.read_bytes())
+            settings = {
+                "path": root / "missing.parquet",
+                "database": db_path,
+                "bundle": bundle,
+            }
+            self.assertFalse(catalog.bootstrap(**settings))
+            with self.assertRaises(catalog.BundleError):
+                catalog.bootstrap(**settings, key=Fernet.generate_key())
+            with closing(catalog.connect(db_path)) as db:
+                self.assertEqual(
+                    db.execute("SELECT COUNT(*) FROM catalog").fetchone()[0], 0
+                )
+            self.assertTrue(catalog.bootstrap(**settings, key=key.decode()))
+            with patch("catalog.restore") as restore:
+                catalog.bootstrap(**settings, key=key.decode())
+                restore.assert_not_called()
+            with closing(catalog.connect(db_path)) as db:
+                self.assertEqual(catalog.find(db, ["barolo"], "2018")[0]["rating"], 4.2)
+
     def test_snapshot_roundtrip_and_private_storage(self):
         from contextlib import closing
 
