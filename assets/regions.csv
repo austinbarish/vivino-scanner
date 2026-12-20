@@ -1,0 +1,115 @@
+country,region,lat,lon,aliases,districts
+France,Bordeaux,44.85,-0.57,medoc|pauillac|margaux|pomerol|saint emilion|st emilion|sauternes|saint estephe|saint julien|saint estèphe|pessac leognan|graves|barsac,Gironde
+France,Burgundy,47.02,4.84,bourgogne|cote de nuits|cote de beaune|beaune|meursault|montrachet|gevrey chambertin|volnay|vosne romanee|pommard|chambolle musigny|corton|puligny|maconnais|pouilly fuisse,Côte-d'Or|Saône-et-Loire|Yonne
+France,Chablis,47.82,3.8,,Yonne
+France,Champagne,49.04,3.96,epernay|damery|reims,Marne|Aube|Aisne|Haute-Marne|Seine-et-Marne
+France,Loire Valley,47.32,0.7,loire|bourgueil|sancerre|chinon|vouvray|anjou|saumur|muscadet|pouilly fume,Loire-Atlantique|Maine-et-Loire|Indre-et-Loire|Loir-et-Cher|Cher|Nièvre|Loiret|Vendée|Sarthe|Vienne
+France,Alsace,48.14,7.3,,Bas-Rhin|Haut-Rhin
+France,Rhône Valley,44.44,4.79,rhone|cotes du rhone|gigondas|chateauneuf du pape|cornas|hermitage|cote rotie|condrieu|vacqueyras|crozes hermitage|ardeche,Rhône|Loire|Ardèche|Drôme|Gard|Vaucluse
+France,Provence,43.49,6.04,bandol|cotes de provence,Var|Bouches-du-Rhône|Alpes-de-Haute-Provence|Alpes-Maritimes
+France,Languedoc,43.38,3.19,languedoc roussillon|minervois|faugeres|corbieres,Aude|Hérault|Gard|Pyrénées-Orientales
+France,Roussillon,42.69,2.86,banyuls,Pyrénées-Orientales
+France,South West,44.45,1.36,cahors|madiran|bergerac|jurancon,Lot|Dordogne|Gers|Tarn|Lot-et-Garonne|Pyrénées-Atlantiques|Haute-Garonne|Hautes-Pyrénées|Tarn-et-Garonne|Aveyron
+France,Beaujolais,46.16,4.65,morgon|fleurie|brouilly,Rhône|Saône-et-Loire
+France,Jura,46.9,5.78,arbois,Jura
+France,Savoie,45.54,6.03,chignin,Savoie|Haute-Savoie|Ain|Isère
+France,Auvergne,45.76,3.12,,Puy-de-Dôme|Allier|Cantal|Haute-Loire
+France,Corsica,42.2,9.15,corse,Haute-Corse|Corse-du-Sud
+Italy,Piedmont,44.7,8.04,piemonte|barolo|barbaresco|monferrato|gavi|langhe|alba|asti|la morra|serralunga,Torino|Alessandria|Asti|Cuneo|Novara|Biella|Vercelli|Verbano-Cusio-Ossola
+Italy,Tuscany,43.41,11.27,toscana|chianti|brunello|montalcino|bolgheri|super tuscan|toscano|vini toscani,Arezzo|Firenze|Grosseto|Livorno|Lucca|Massa-Carrara|Pisa|Pistoia|Prato|Siena
+Italy,Veneto,45.5,11.45,valpolicella|soave|amarone|verona|valdobbiadene,Belluno|Padova|Rovigo|Treviso|Venezia|Verona|Vicenza
+Italy,Trentino-Alto Adige,46.32,11.24,alto adige|trentino|sudtirol,Trento|Bolzano
+Italy,Friuli,46.03,13.32,collio|friuli venezia giulia,Gorizia|Pordenone|Trieste|Udine
+Italy,Lombardy,45.55,9.89,lombardia|franciacorta|valtellina,Bergamo|Brescia|Como|Cremona|Lecco|Lodi|Mantova|Milano|Monza e Brianza|Pavia|Sondrio|Varese
+Italy,Emilia-Romagna,44.5,11.28,emilia romagna,Bologna|Ferrara|Forlì-Cesena|Modena|Parma|Piacenza|Ravenna|Reggio Emilia|Rimini
+Italy,Liguria,44.24,9.37,cinque terre,Genova|Imperia|La Spezia|Savona
+Italy,Marche,43.46,13.23,jesi,Ancona|Ascoli Piceno|Fermo|Macerata|Pesaro e Urbino
+Italy,Umbria,42.97,12.53,orvieto|montefalco,Perugia|Terni
+Italy,Abruzzo,42.28,14.03,abruzzi,Chieti|L'Aquila|Pescara|Teramo
+Italy,Lazio,41.87,12.63,frascati,Frosinone|Latina|Rieti|Roma|Viterbo
+Italy,Campania,41.05,14.86,taurasi|avellino|tufo,Avellino|Benevento|Caserta|Napoli|Salerno
+Italy,Puglia,40.84,17.1,apulia|salento|manduria,Bari|Barletta-Andria Trani|Brindisi|Foggia|Lecce|Taranto
+Italy,Sicily,37.55,14.2,sicilia|etna|marsala,Agrigento|Caltanissetta|Catania|Enna|Messina|Palermo|Ragusa|Siracusa|Trapani
+Italy,Sardinia,40.18,9.04,sardegna,Cagliari|Carbonia-Iglesias|Medio Campidano|Nuoro|Ogliastra|Olbia-Tempio|Oristano|Sassari
+Italy,Calabria,39.1,16.46,,Catanzaro|Cosenza|Crotone|Reggio Calabria|Vibo Valentia
+Italy,Basilicata,40.84,15.86,vulture,Matera|Potenza
+Italy,Aosta Valley,45.73,7.3,valle d aosta,Aosta
+Spain,Rioja,42.46,-2.5,la rioja,La Rioja|Álava|Navarra
+Spain,Ribera del Duero,41.62,-3.78,,Burgos|Soria|Segovia|Valladolid
+Spain,Priorat,41.18,0.76,priorato,Tarragona
+Spain,Rías Baixas,42.46,-8.71,rias baixas|rías baixas,Pontevedra|La Coruña
+Spain,Galicia,42.46,-7.48,ribeira sacra|valdeorras|ribeiro,Pontevedra|La Coruña|Lugo|Orense
+Spain,Bierzo,42.56,-6.65,,León
+Spain,Rueda,41.41,-4.96,,Valladolid|Segovia|Ávila
+Spain,Toro,41.52,-5.4,,Zamora|Valladolid
+Spain,Catalonia,41.39,1.69,catalunya|penedes|montsant|cataluna,Barcelona|Tarragona|Gerona|Lérida
+Spain,Jerez,36.69,-6.13,sherry|sanlucar,Cádiz|Sevilla
+Spain,Andalusia,37.23,-4.68,andalucia|malaga,Almería|Cádiz|Córdoba|Granada|Huelva|Jaén|Málaga|Sevilla
+Spain,Valencia,39.47,-0.65,utiel requena,Valencia|Alicante|Castellón
+Spain,Jumilla,38.47,-1.32,yecla,Murcia|Albacete
+Spain,Navarra,42.48,-1.67,,Navarra
+Spain,Madrid,40.37,-3.79,,Madrid
+Spain,La Mancha,39.35,-3.14,castilla la mancha,Albacete|Ciudad Real|Cuenca|Toledo
+Spain,Aragon,41.61,-1.3,calatayud|campo de borja,Huesca|Zaragoza|Teruel
+Spain,Basque Country,43.25,-2.35,getaria|txakoli,Bizkaia|Gipuzkoa|Álava
+United States,Napa Valley,38.49,-122.4,napa|rutherford|oakville|stags leap|calistoga|howell mountain|yountville|st helena|mount veeder,"Napa, California"
+United States,Sonoma,38.48,-122.86,sonoma coast|sonoma county|russian river valley|alexander valley|dry creek valley|petaluma gap,"Sonoma, California"
+United States,Carneros,38.25,-122.36,los carneros,"Sonoma, California|Napa, California"
+United States,Mendocino,39.18,-123.45,anderson valley,"Mendocino, California"
+United States,Santa Cruz Mountains,37.17,-122.07,,"Santa Cruz, California|San Mateo, California|Santa Clara, California"
+United States,Central Coast,36.36,-121.5,monterey|santa lucia highlands,"Santa Barbara, California|San Luis Obispo, California|Monterey, California|San Benito, California|Santa Clara, California|Santa Cruz, California|San Mateo, California|Alameda, California|Contra Costa, California"
+United States,Paso Robles,35.62,-120.69,san luis obispo,"San Luis Obispo, California"
+United States,Santa Barbara,34.66,-120.15,santa rita hills|sta rita hills|santa maria valley|santa ynez,"Santa Barbara, California"
+United States,California,37.67,-120.9,,"San Benito, California|Shasta, California|Sierra, California|Fresno, California|Amador, California|El Dorado, California|Monterey, California|San Bernardino, California|Tehama, California|Nevada, California|Tuolumne, California|Santa Barbara, California|Trinity, California|Stanislaus, California|Colusa, California|Alpine, California|Siskiyou, California|Del Norte, California|Inyo, California|San Joaquin, California|Imperial, California|Calaveras, California|Butte, California|Madera, California|Ventura, California|Orange, California|Kern, California|Contra Costa, California|Kings, California|Mendocino, California|Sonoma, California|Yuba, California|Merced, California|Tulare, California|Sacramento, California|Solano, California|San Francisco, California|Mariposa, California|Marin, California|Sutter, California|Lassen, California|Riverside, California|Plumas, California|Santa Clara, California|Placer, California|San Luis Obispo, California|San Mateo, California|Mono, California|San Diego, California|Napa, California|Alameda, California|Yolo, California|Lake, California|Los Angeles, California|Glenn, California|Santa Cruz, California|Humboldt, California|Modoc, California"
+United States,Willamette Valley,45.1,-123.1,willamette|dundee hills|eola amity hills|yamhill carlton,"Yamhill, Oregon|Polk, Oregon|Lane, Oregon|Benton, Oregon|Marion, Oregon|Clackamas, Oregon|Washington, Oregon|Multnomah, Oregon|Linn, Oregon"
+United States,Oregon,43.55,-122.9,,"Gilliam, Oregon|Grant, Oregon|Josephine, Oregon|Baker, Oregon|Curry, Oregon|Linn, Oregon|Marion, Oregon|Lake, Oregon|Columbia, Oregon|Harney, Oregon|Morrow, Oregon|Benton, Oregon|Lane, Oregon|Jefferson, Oregon|Yamhill, Oregon|Deschutes, Oregon|Clatsop, Oregon|Klamath, Oregon|Coos, Oregon|Douglas, Oregon|Clackamas, Oregon|Polk, Oregon|Multnomah, Oregon|Lincoln, Oregon|Wallowa, Oregon|Malheur, Oregon|Wasco, Oregon|Hood River, Oregon|Washington, Oregon|Wheeler, Oregon|Tillamook, Oregon|Union, Oregon|Crook, Oregon|Umatilla, Oregon|Sherman, Oregon|Jackson, Oregon"
+United States,Columbia Valley,46.47,-119.74,yakima valley|red mountain|horse heaven hills,"Benton, Washington|Yakima, Washington|Franklin, Washington|Grant, Washington|Walla Walla, Washington|Douglas, Washington|Chelan, Washington|Klickitat, Washington|Umatilla, Oregon|Morrow, Oregon"
+United States,Walla Walla,46.05,-118.33,,"Walla Walla, Washington|Umatilla, Oregon"
+United States,Washington,47.13,-120.44,washington state,"Pierce, Washington|Adams, Washington|Pend Oreille, Washington|King, Washington|Chelan, Washington|Kittitas, Washington|Garfield, Washington|Grant, Washington|Okanogan, Washington|Franklin, Washington|Klickitat, Washington|Clark, Washington|Skagit, Washington|Walla Walla, Washington|Pacific, Washington|Cowlitz, Washington|Wahkiakum, Washington|Lewis, Washington|Clallam, Washington|Grays Harbor, Washington|Jefferson, Washington|Lincoln, Washington|Mason, Washington|San Juan, Washington|Stevens, Washington|Whatcom, Washington|Douglas, Washington|Snohomish, Washington|Thurston, Washington|Columbia, Washington|Yakima, Washington|Benton, Washington|Island, Washington|Spokane, Washington|Whitman, Washington|Ferry, Washington|Skamania, Washington|Asotin, Washington|Kitsap, Washington"
+United States,Finger Lakes,42.67,-76.9,seneca lake,"Seneca, New York|Yates, New York|Cayuga, New York|Schuyler, New York|Ontario, New York|Tompkins, New York|Steuben, New York|Wayne, New York"
+United States,New York,41.9,-74.1,long island,"Schoharie, New York|Seneca, New York|Orleans, New York|Wayne, New York|Greene, New York|Allegany, New York|Oswego, New York|Nassau, New York|Monroe, New York|Herkimer, New York|New York, New York|St. Lawrence, New York|Orange, New York|Tompkins, New York|Onondaga, New York|Albany, New York|Suffolk, New York|Jefferson, New York|Livingston, New York|Wyoming, New York|Schuyler, New York|Tioga, New York|Chemung, New York|Westchester, New York|Niagara, New York|Oneida, New York|Essex, New York|Otsego, New York|Hamilton, New York|Montgomery, New York|Franklin, New York|Lewis, New York|Broome, New York|Schenectady, New York|Steuben, New York|Chenango, New York|Sullivan, New York|Putnam, New York|Rockland, New York|Columbia, New York|Clinton, New York|Kings, New York|Cattaraugus, New York|Chautauqua, New York|Queens, New York|Rensselaer, New York|Richmond, New York|Ulster, New York|Bronx, New York|Saratoga, New York|Fulton, New York|Dutchess, New York|Cayuga, New York|Erie, New York|Cortland, New York|Madison, New York|Washington, New York|Genesee, New York|Warren, New York|Delaware, New York|Yates, New York|Ontario, New York"
+United States,Virginia,38.04,-78.48,monticello,"Waynesboro, Virginia|Emporia, Virginia|Buena Vista, Virginia|Danville, Virginia|Galax, Virginia|Harrisonburg, Virginia|Martinsville, Virginia|Charlottesville, Virginia|King George, Virginia|Richmond, Virginia|Scott, Virginia|Botetourt, Virginia|York, Virginia|Rappahannock, Virginia|Greene, Virginia|Radford, Virginia|Louisa, Virginia|Salem, Virginia|Hopewell, Virginia|Falls Church, Virginia|Lexington, Virginia|Cumberland, Virginia|Pulaski, Virginia|Loudoun, Virginia|Appomattox, Virginia|Norton, Virginia|Henrico, Virginia|Franklin, Virginia|Henry, Virginia|Hampton, Virginia|Highland, Virginia|King William, Virginia|Montgomery, Virginia|Richmond, Virginia|Amherst, Virginia|Mathews, Virginia|Petersburg, Virginia|Goochland, Virginia|Albemarle, Virginia|Prince Edward, Virginia|Caroline, Virginia|Fluvanna, Virginia|Northumberland, Virginia|Isle of Wight, Virginia|Manassas Park, Virginia|King and Queen, Virginia|Bristol, Virginia|Colonial Heights, Virginia|Tazewell, Virginia|Clarke, Virginia|Halifax, Virginia|Arlington, Virginia|Surry, Virginia|Warren, Virginia|Washington, Virginia|Wise, Virginia|Winchester, Virginia|Charles City, Virginia|Page, Virginia|Bland, Virginia|Sussex, Virginia|Lunenburg, Virginia|Buchanan, Virginia|Mecklenburg, Virginia|Amelia, Virginia|Gloucester, Virginia|Shenandoah, Virginia|Dickenson, Virginia|Staunton, Virginia|Floyd, Virginia|Roanoke, Virginia|Alleghany, Virginia|Giles, Virginia|Franklin, Virginia|Bath, Virginia|Pittsylvania, Virginia|Northampton, Virginia|Culpeper, Virginia|James City, Virginia|Fauquier, Virginia|Orange, Virginia|Lynchburg, Virginia|Campbell, Virginia|Norfolk, Virginia|Poquoson, Virginia|Portsmouth, Virginia|Chesterfield, Virginia|Suffolk, Virginia|Craig, Virginia|Frederick, Virginia|Chesapeake, Virginia|Dinwiddie, Virginia|Powhatan, Virginia|Greensville, Virginia|Hanover, Virginia|Rockbridge, Virginia|Spotsylvania, Virginia|Stafford, Virginia|Carroll, Virginia|Newport News, Virginia|Grayson, Virginia|Accomack, Virginia|Prince George, Virginia|New Kent, Virginia|Wythe, Virginia|Patrick, Virginia|Southampton, Virginia|Charlotte, Virginia|Rockingham, Virginia|Williamsburg, Virginia|Smyth, Virginia|Middlesex, Virginia|Alexandria, Virginia|Brunswick, Virginia|Fairfax, Virginia|Manassas, Virginia|Nottoway, Virginia|Prince William, Virginia|Russell, Virginia|Buckingham, Virginia|Augusta, Virginia|Madison, Virginia|Fairfax, Virginia|Westmoreland, Virginia|Lancaster, Virginia|Essex, Virginia|Bedford, Virginia|Roanoke, Virginia|Fredericksburg, Virginia|Virginia Beach, Virginia|Nelson, Virginia|Covington, Virginia|Lee, Virginia"
+United States,Texas Hill Country,30.25,-98.8,,"Gillespie, Texas|Blanco, Texas|Kerr, Texas|Kendall, Texas|Burnet, Texas|Travis, Texas|Hays, Texas|Llano, Texas"
+Germany,Mosel,49.93,6.95,saar,Rheinland-Pfalz|Saarland
+Germany,Rheingau,50.02,8.02,,Hessen
+Germany,Pfalz,49.36,8.15,,Rheinland-Pfalz
+Germany,Rheinhessen,49.83,8.2,,Rheinland-Pfalz
+Germany,Nahe,49.82,7.72,,Rheinland-Pfalz
+Germany,Baden,48.08,7.75,,Baden-Württemberg
+Austria,Wachau,48.37,15.45,,Niederösterreich
+Austria,Kamptal,48.48,15.69,,Niederösterreich
+Austria,Burgenland,47.76,16.67,,Burgenland
+Austria,Styria,46.73,15.55,steiermark,Steiermark
+Portugal,Douro,41.15,-7.62,porto,Vila Real|Viseu|Bragança|Guarda
+Portugal,Vinho Verde,41.75,-8.4,minho,Viana do Castelo|Braga|Porto|Aveiro|Vila Real|Viseu
+Portugal,Dão,40.58,-7.91,,Viseu|Coimbra|Guarda
+Portugal,Alentejo,38.57,-7.92,,Évora|Portalegre|Beja
+Argentina,Mendoza,-33.04,-68.87,lujan de cuyo,Mendoza
+Argentina,Uco Valley,-33.6,-69.16,valle de uco,Mendoza
+Argentina,Salta,-26.07,-65.98,cafayate,Salta
+Argentina,Patagonia,-39,-67.7,rio negro,Neuquén|Río Negro|Chubut
+Chile,Maipo Valley,-33.72,-70.67,maipo,Región Metropolitana de Santiago
+Chile,Colchagua,-34.64,-71.32,,Libertador General Bernardo O'Higgins
+Chile,Casablanca Valley,-33.31,-71.41,,Valparaíso
+Chile,Aconcagua,-32.77,-70.75,,Valparaíso
+Chile,Maule,-35.5,-71.65,,Maule
+Australia,Barossa Valley,-34.52,138.97,barossa,South Australia
+Australia,McLaren Vale,-35.21,138.55,,South Australia
+Australia,Margaret River,-33.95,115.07,,Western Australia
+Australia,Yarra Valley,-37.7,145.48,,Victoria
+Australia,Hunter Valley,-32.78,151.3,,New South Wales
+Australia,Clare Valley,-33.84,138.62,,South Australia
+Australia,Tasmania,-42,147,,Tasmania
+New Zealand,Marlborough,-41.52,173.9,,Marlborough District
+New Zealand,Central Otago,-45.05,169.2,otago,Otago
+New Zealand,Hawke’s Bay,-39.6,176.8,hawkes bay|hawke s bay,Hawke's Bay
+New Zealand,Martinborough,-41.22,175.46,,Wellington
+South Africa,Stellenbosch,-33.94,18.86,,Western Cape
+South Africa,Swartland,-33.45,18.75,,Western Cape
+South Africa,Paarl,-33.73,18.96,,Western Cape
+Canada,Okanagan Valley,49.5,-119.56,okanagan,British Columbia
+Canada,Niagara Peninsula,43.15,-79.24,niagara,Ontario
+Greece,Santorini,36.4,25.44,,Notio Aigaio
+Greece,Naoussa,40.64,22.06,,Kentriki Makedonia
+Hungary,Tokaj,48.12,21.4,tokaji,Borsod-Abaúj-Zemplén
+Switzerland,Valais,46.23,7.36,,Valais

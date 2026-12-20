@@ -1,6 +1,17 @@
+[client]
+toolbarMode = "minimal"
+
 [theme]
-primaryColor = "#7B1E26"  # Deep Bordeaux (Red Wine)
-backgroundColor = "#F9F6EE"  # Off-White for elegance
-secondaryBackgroundColor = "#F4E19C"  # White Wine Gold
-textColor = "#3C2F2F"  # Dark Brown for readability
+base = "light"
+primaryColor = "#922444"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#19232E"
 font = "sans serif"
+baseRadius = "4px"
+buttonRadius = "4px"
+borderColor = "#CFD5DD"
+showWidgetBorder = true
+dataframeBorderColor = "#DEE3E9"
+dataframeHeaderBackgroundColor = "#EFF2F5"
+dataframeHeaderTextColor = "#263442"

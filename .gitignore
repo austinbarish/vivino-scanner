@@ -4,3 +4,15 @@ vivino.js
 package-lock.json
 package.json
 .streamlit/secrets.toml
+/temp/
+__pycache__/
+.vivino-cache/
+
+.venv/
+
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.parquet
